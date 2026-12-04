@@ -698,12 +698,12 @@
                 ]
                 },
 {
-    "description": "Double F12 -> Shift+Cmd+1",
+    "description": "Double F12 -> CleanShot X Capture Fullscreen (cleanshot://capture-fullscreen)",
     "type": "basic",
     "from": { "key_code": "f12" },
     "to": [
         { "set_variable": { "name": "f12_pressed", "value": 0 } },
-        { "key_code": "1", "modifiers": ["left_shift", "left_command"] }
+        { "shell_command": "open 'cleanshot://capture-fullscreen'" }
     ],
     "conditions": [
         { "type": "variable_if", "name": "f12_pressed", "value": 1 },
@@ -724,7 +724,7 @@
     ]
 },
 {
-    "description": "Single F12 -> Cmd+Ctrl+Opt+Semicolon (delayed, canceled by double-press)",
+    "description": "Single F12 -> CleanShot X Capture Area (cleanshot://capture-area, delayed, canceled by double-press)",
     "type": "basic",
     "from": { "key_code": "f12" },
     "to": [
@@ -732,10 +732,7 @@
     ],
     "to_delayed_action": {
         "to_if_invoked": [
-            {
-                "key_code": "semicolon",
-                "modifiers": ["left_command", "left_control", "left_option"]
-            },
+            { "shell_command": "open 'cleanshot://capture-area'" },
             { "set_variable": { "name": "f12_pressed", "value": 0 } }
         ],
         "to_if_canceled": [
