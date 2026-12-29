@@ -1,8 +1,8 @@
 {
-  "title": "FrontmostIfVscode_summary4",
+  "title": "FrontmostIfVscode_summary5",
   "rules": [
     {
-      "description": "FrontmostIfVscode_summary4",
+      "description": "FrontmostIfVscode_summary5",
       "manipulators": [
         {
           "description": "0ゼロ_エディターレイアウト2x2",
@@ -2390,6 +2390,38 @@
           "to": [
             {
               "key_code": "6",
+              "modifiers": [
+                "left_control",
+                "left_option"
+              ]
+            }
+          ],
+          "conditions": [
+            {
+              "type": "frontmost_application_if",
+              "bundle_identifiers": [
+                "^com.microsoft.VSCode$"
+              ]
+            }
+          ]
+        },
+        {
+          "description": "RightOption + Quote_Terminal New",
+          "type": "basic",
+          "from": {
+            "key_code": "quote",
+            "modifiers": {
+              "mandatory": [
+                "right_option"
+              ],
+              "optional": [
+                "caps_lock"
+              ]
+            }
+          },
+          "to": [
+            {
+              "key_code": "7",
               "modifiers": [
                 "left_control",
                 "left_option"
