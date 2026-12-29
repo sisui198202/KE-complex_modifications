@@ -1,8 +1,8 @@
 {
-    "title": "FrontmostIfPathFinder_summary3",
+    "title": "FrontmostIfPathFinder_summary4",
     "rules": [
         {
-            "description": "FrontmostIfPathFinder_summary3",
+            "description": "FrontmostIfPathFinder_summary4",
             "manipulators": [
                 {
                     "description": "LeftCommand + Quote_右の枠へ移動-左の枠へ移動",
@@ -113,7 +113,9 @@
                     "description": "RightOption + X_OpenFromClipboard-CleanShotX",
                     "type": "basic",
                     "from": <%= from("x", ["right_option"], ["caps_lock"]) %>,
-                    "to": <%= to([["open_bracket", ["right_shift", "right_gui", "right_option"]]]) %>,
+                    "to": [
+                        { "shell_command": "open 'cleanshot://open-from-clipboard'" }
+                    ],
                     "conditions": [ <%= frontmost_application_if("pathfinder") %> ]
                 },
                 {
