@@ -1,8 +1,8 @@
 {
-  "title": "FrontmostIfVscode_summary7",
+  "title": "FrontmostIfVscode_summary8",
   "rules": [
     {
-      "description": "FrontmostIfVscode_summary7",
+      "description": "FrontmostIfVscode_summary8",
       "manipulators": [
         {
           "description": "0ゼロ_エディターレイアウト2x2",
@@ -2406,13 +2406,13 @@
           ]
         },
         {
-          "description": "LeftOption + CloseBracket_Terminal Kill",
+          "description": "RightCommand + G_Terminal Kill",
           "type": "basic",
           "from": {
-            "key_code": "close_bracket",
+            "key_code": "g",
             "modifiers": {
               "mandatory": [
-                "left_option"
+                "right_command"
               ],
               "optional": [
                 "caps_lock"
@@ -2425,7 +2425,8 @@
               "modifiers": [
                 "left_control",
                 "left_option"
-              ]
+              ],
+              "repeat": false
             }
           ],
           "conditions": [

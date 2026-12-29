@@ -1,8 +1,8 @@
 {
-    "title": "FrontmostIfVscode_summary7",
+    "title": "FrontmostIfVscode_summary8",
     "rules": [
         {
-            "description": "FrontmostIfVscode_summary7",
+            "description": "FrontmostIfVscode_summary8",
             "manipulators": [
                 {
                     "description": "0ゼロ_エディターレイアウト2x2",
@@ -581,10 +581,10 @@
                     "conditions": [ <%= frontmost_application_if("vscode") %> ]
                 },
                 {
-                    "description": "LeftOption + CloseBracket_Terminal Kill",
+                    "description": "RightCommand + G_Terminal Kill",
                     "type": "basic",
-                    "from": <%= from("close_bracket", ["left_option"], ["caps_lock"]) %>,
-                    "to": <%= to([["3", ["left_control", "left_option"]]]) %>,
+                    "from": <%= from("g", ["right_command"], ["caps_lock"]) %>,
+                    "to": <%= to([{ "key_code" => "3", "modifiers" => ["left_control", "left_option"], "repeat" => false }]) %>,
                     "conditions": [ <%= frontmost_application_if("vscode") %> ]
                 },
                 {
