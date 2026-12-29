@@ -1,8 +1,8 @@
 {
-  "title": "FrontmostIfVscode_summary5",
+  "title": "FrontmostIfVscode_summary6",
   "rules": [
     {
-      "description": "FrontmostIfVscode_summary5",
+      "description": "FrontmostIfVscode_summary6",
       "manipulators": [
         {
           "description": "0ゼロ_エディターレイアウト2x2",
@@ -2422,6 +2422,38 @@
           "to": [
             {
               "key_code": "7",
+              "modifiers": [
+                "left_control",
+                "left_option"
+              ]
+            }
+          ],
+          "conditions": [
+            {
+              "type": "frontmost_application_if",
+              "bundle_identifiers": [
+                "^com.microsoft.VSCode$"
+              ]
+            }
+          ]
+        },
+        {
+          "description": "LeftOption + CloseBracket_Terminal Kill",
+          "type": "basic",
+          "from": {
+            "key_code": "close_bracket",
+            "modifiers": {
+              "mandatory": [
+                "left_option"
+              ],
+              "optional": [
+                "caps_lock"
+              ]
+            }
+          },
+          "to": [
+            {
+              "key_code": "3",
               "modifiers": [
                 "left_control",
                 "left_option"
