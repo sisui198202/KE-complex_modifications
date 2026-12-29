@@ -1,8 +1,8 @@
 {
-  "title": "FunctionkeySummary98",
+  "title": "FunctionkeySummary99",
   "rules": [
     {
-      "description": "FunctionkeySummary98",
+      "description": "FunctionkeySummary99",
       "manipulators": [
         {
           "description": "Double F1 -> Cmd+Opt+shift+2",
@@ -1187,6 +1187,42 @@
               "name": "f11_pressed",
               "value": 0
             },
+            {
+              "type": "frontmost_application_unless",
+              "bundle_identifiers": [
+                "^com.vmware.fusion$",
+                "^com.vmware.horizon$",
+                "^com.vmware.view$",
+                "^com.parallels.desktop$",
+                "^com.parallels.vm$",
+                "^com.parallels.desktop.console$",
+                "^org.virtualbox.app.VirtualBoxVM$",
+                "^com.vmware.proxyApp.",
+                "^com.parallels.winapp."
+              ]
+            }
+          ]
+        },
+        {
+          "description": "LeftOption + F12 -> CleanShot X Self Timer (cleanshot://self-timer)",
+          "type": "basic",
+          "from": {
+            "key_code": "f12",
+            "modifiers": {
+              "mandatory": [
+                "left_option"
+              ],
+              "optional": [
+                "caps_lock"
+              ]
+            }
+          },
+          "to": [
+            {
+              "shell_command": "open 'cleanshot://self-timer'"
+            }
+          ],
+          "conditions": [
             {
               "type": "frontmost_application_unless",
               "bundle_identifiers": [
