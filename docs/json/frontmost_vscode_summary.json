@@ -1,8 +1,8 @@
 {
-  "title": "FrontmostIfVscode_summary9",
+  "title": "FrontmostIfVscode_summary10",
   "rules": [
     {
-      "description": "FrontmostIfVscode_summary9",
+      "description": "FrontmostIfVscode_summary10",
       "manipulators": [
         {
           "description": "0ゼロ_エディターレイアウト2x2",
@@ -2683,38 +2683,6 @@
               "modifiers": [
                 "left_shift",
                 "left_control"
-              ]
-            }
-          ],
-          "conditions": [
-            {
-              "type": "frontmost_application_if",
-              "bundle_identifiers": [
-                "^com.microsoft.VSCode$"
-              ]
-            }
-          ]
-        },
-        {
-          "description": "RightAlt + semicolon_SplitTerminal",
-          "type": "basic",
-          "from": {
-            "key_code": "semicolon",
-            "modifiers": {
-              "mandatory": [
-                "right_option"
-              ],
-              "optional": [
-                "caps_lock"
-              ]
-            }
-          },
-          "to": [
-            {
-              "key_code": "f4",
-              "modifiers": [
-                "left_option",
-                "right_command"
               ]
             }
           ],
