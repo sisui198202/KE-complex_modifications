@@ -1,8 +1,8 @@
 {
-    "title": "FrontmostIfVscode_summary8",
+    "title": "FrontmostIfVscode_summary9",
     "rules": [
         {
-            "description": "FrontmostIfVscode_summary8",
+            "description": "FrontmostIfVscode_summary9",
             "manipulators": [
                 {
                     "description": "0ゼロ_エディターレイアウト2x2",
@@ -571,13 +571,6 @@
                     "type": "basic",
                     "from": <%= from("b", ["right_option"], ["caps_lock"]) %>,
                     "to": <%= to([["f5", ["right_command"]]]) %>,
-                    "conditions": [ <%= frontmost_application_if("vscode") %> ]
-                },
-                {
-                    "description": "RightOption + Comma_Terminal Next Group",
-                    "type": "basic",
-                    "from": <%= from("comma", ["right_option"], ["caps_lock"]) %>,
-                    "to": <%= to([["6", ["left_control", "left_option"]]]) %>,
                     "conditions": [ <%= frontmost_application_if("vscode") %> ]
                 },
                 {
