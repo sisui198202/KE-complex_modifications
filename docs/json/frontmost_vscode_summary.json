@@ -1,8 +1,8 @@
 {
-  "title": "FrontmostIfVscode_summary11",
+  "title": "FrontmostIfVscode_summary12",
   "rules": [
     {
-      "description": "FrontmostIfVscode_summary11",
+      "description": "FrontmostIfVscode_summary12",
       "manipulators": [
         {
           "description": "0ゼロ_エディターレイアウト2x2",
@@ -2248,6 +2248,40 @@
           ]
         },
         {
+          "description": "LeftOption + X_パネルを右と下で切り替え",
+          "type": "basic",
+          "from": {
+            "key_code": "x",
+            "modifiers": {
+              "mandatory": [
+                "left_option"
+              ],
+              "optional": [
+                "caps_lock"
+              ]
+            }
+          },
+          "to": [
+            {
+              "key_code": "d",
+              "modifiers": [
+                "left_control",
+                "left_option",
+                "left_command"
+              ],
+              "repeat": false
+            }
+          ],
+          "conditions": [
+            {
+              "type": "frontmost_application_if",
+              "bundle_identifiers": [
+                "^com.microsoft.VSCode$"
+              ]
+            }
+          ]
+        },
+        {
           "description": "LeftOption + Y_アウトラインビューにフォーカスを置く",
           "type": "basic",
           "from": {
@@ -2363,6 +2397,74 @@
               "modifiers": [
                 "right_command"
               ]
+            }
+          ],
+          "conditions": [
+            {
+              "type": "frontmost_application_if",
+              "bundle_identifiers": [
+                "^com.microsoft.VSCode$"
+              ]
+            }
+          ]
+        },
+        {
+          "description": "RightOption + Comma_エディターグループの最大化切り替え",
+          "type": "basic",
+          "from": {
+            "key_code": "comma",
+            "modifiers": {
+              "mandatory": [
+                "right_option"
+              ],
+              "optional": [
+                "caps_lock"
+              ]
+            }
+          },
+          "to": [
+            {
+              "key_code": "f",
+              "modifiers": [
+                "left_control",
+                "left_option",
+                "left_command"
+              ],
+              "repeat": false
+            }
+          ],
+          "conditions": [
+            {
+              "type": "frontmost_application_if",
+              "bundle_identifiers": [
+                "^com.microsoft.VSCode$"
+              ]
+            }
+          ]
+        },
+        {
+          "description": "RightOption + CloseBracket_左右のサイドバーを閉じてエディターとターミナルを並べる",
+          "type": "basic",
+          "from": {
+            "key_code": "close_bracket",
+            "modifiers": {
+              "mandatory": [
+                "right_option"
+              ],
+              "optional": [
+                "caps_lock"
+              ]
+            }
+          },
+          "to": [
+            {
+              "key_code": "j",
+              "modifiers": [
+                "left_control",
+                "left_option",
+                "left_command"
+              ],
+              "repeat": false
             }
           ],
           "conditions": [
@@ -2621,6 +2723,40 @@
                 "left_control",
                 "left_shift"
               ]
+            }
+          ],
+          "conditions": [
+            {
+              "type": "frontmost_application_if",
+              "bundle_identifiers": [
+                "^com.microsoft.VSCode$"
+              ]
+            }
+          ]
+        },
+        {
+          "description": "RightOption + Quote_中央寄せレイアウトの切り替え",
+          "type": "basic",
+          "from": {
+            "key_code": "quote",
+            "modifiers": {
+              "mandatory": [
+                "right_option"
+              ],
+              "optional": [
+                "caps_lock"
+              ]
+            }
+          },
+          "to": [
+            {
+              "key_code": "l",
+              "modifiers": [
+                "left_control",
+                "left_option",
+                "left_command"
+              ],
+              "repeat": false
             }
           ],
           "conditions": [

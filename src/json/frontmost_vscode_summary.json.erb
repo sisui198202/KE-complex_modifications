@@ -1,8 +1,8 @@
 {
-    "title": "FrontmostIfVscode_summary11",
+    "title": "FrontmostIfVscode_summary12",
     "rules": [
         {
-            "description": "FrontmostIfVscode_summary11",
+            "description": "FrontmostIfVscode_summary12",
             "manipulators": [
                 {
                     "description": "0ゼロ_エディターレイアウト2x2",
@@ -546,6 +546,13 @@
                     "conditions": [ <%= frontmost_application_if("vscode") %> ]
                 },
                 {
+                    "description": "LeftOption + X_パネルを右と下で切り替え",
+                    "type": "basic",
+                    "from": <%= from("x", ["left_option"], ["caps_lock"]) %>,
+                    "to": <%= to([{ "key_code" => "d", "modifiers" => ["left_control", "left_option", "left_command"], "repeat" => false }]) %>,
+                    "conditions": [ <%= frontmost_application_if("vscode") %> ]
+                },
+                {
                     "description": "LeftOption + Y_アウトラインビューにフォーカスを置く",
                     "type": "basic",
                     "from": <%= from("y", ["left_option"], ["caps_lock"]) %>,
@@ -571,6 +578,20 @@
                     "type": "basic",
                     "from": <%= from("b", ["right_option"], ["caps_lock"]) %>,
                     "to": <%= to([["f5", ["right_command"]]]) %>,
+                    "conditions": [ <%= frontmost_application_if("vscode") %> ]
+                },
+                {
+                    "description": "RightOption + Comma_エディターグループの最大化切り替え",
+                    "type": "basic",
+                    "from": <%= from("comma", ["right_option"], ["caps_lock"]) %>,
+                    "to": <%= to([{ "key_code" => "f", "modifiers" => ["left_control", "left_option", "left_command"], "repeat" => false }]) %>,
+                    "conditions": [ <%= frontmost_application_if("vscode") %> ]
+                },
+                {
+                    "description": "RightOption + CloseBracket_左右のサイドバーを閉じてエディターとターミナルを並べる",
+                    "type": "basic",
+                    "from": <%= from("close_bracket", ["right_option"], ["caps_lock"]) %>,
+                    "to": <%= to([{ "key_code" => "j", "modifiers" => ["left_control", "left_option", "left_command"], "repeat" => false }]) %>,
                     "conditions": [ <%= frontmost_application_if("vscode") %> ]
                 },
                 {
@@ -627,6 +648,13 @@
                     "type": "basic",
                     "from": <%= from("q", ["right_option"], ["caps_lock"]) %>,
                     "to": <%= to([["semicolon", ["left_control", "left_shift"]]]) %>,
+                    "conditions": [ <%= frontmost_application_if("vscode") %> ]
+                },
+                {
+                    "description": "RightOption + Quote_中央寄せレイアウトの切り替え",
+                    "type": "basic",
+                    "from": <%= from("quote", ["right_option"], ["caps_lock"]) %>,
+                    "to": <%= to([{ "key_code" => "l", "modifiers" => ["left_control", "left_option", "left_command"], "repeat" => false }]) %>,
                     "conditions": [ <%= frontmost_application_if("vscode") %> ]
                 },
                 {
