@@ -1,8 +1,8 @@
 {
-  "title": "FrontmostIfVscode_summary10",
+  "title": "FrontmostIfVscode_summary11",
   "rules": [
     {
-      "description": "FrontmostIfVscode_summary10",
+      "description": "FrontmostIfVscode_summary11",
       "manipulators": [
         {
           "description": "0ゼロ_エディターレイアウト2x2",
@@ -1495,9 +1495,10 @@
           },
           "to": [
             {
-              "key_code": "1",
+              "key_code": "b",
               "modifiers": [
-                "right_shift",
+                "right_command",
+                "right_option",
                 "left_control"
               ]
             }

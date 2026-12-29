@@ -1,8 +1,8 @@
 {
-    "title": "FrontmostIfVscode_summary10",
+    "title": "FrontmostIfVscode_summary11",
     "rules": [
         {
-            "description": "FrontmostIfVscode_summary10",
+            "description": "FrontmostIfVscode_summary11",
             "manipulators": [
                 {
                     "description": "0ゼロ_エディターレイアウト2x2",
@@ -381,7 +381,7 @@
                     "description": "RightCommand + B_タスクの実行",
                     "type": "basic",
                     "from": <%= from("b", ["right_command"], ["caps_lock"]) %>,
-                    "to": <%= to([["1", ["right_shift", "left_control"]]]) %>,
+                    "to": <%= to([["b", ["right_command", "right_option", "left_control"]]]) %>,
                     "conditions": [ <%= frontmost_application_if("vscode") %> ]
                 },
                 {
