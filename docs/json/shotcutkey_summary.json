@@ -1,8 +1,8 @@
 {
-  "title": "ShotCutKeySummary2",
+  "title": "ShotCutKeySummary3",
   "rules": [
     {
-      "description": "ShotCutKeySummary2",
+      "description": "ShotCutKeySummary3",
       "manipulators": [
         {
           "description": "RightCommand + A_NewFileCreate",
@@ -1353,12 +1353,7 @@
           },
           "to": [
             {
-              "key_code": "quote",
-              "modifiers": [
-                "left_option",
-                "left_control",
-                "right_command"
-              ]
+              "shell_command": "open 'cleanshot://capture-window'"
             }
           ],
           "conditions": [
