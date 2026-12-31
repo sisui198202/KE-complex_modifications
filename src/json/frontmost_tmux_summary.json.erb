@@ -1,0 +1,94 @@
+{
+    "title": "FrontmostIfIterm_tmux_summary",
+    "rules": [
+        {
+            "description": "FrontmostIfIterm_tmux_summary（iTerm をいつも tmux で開く前提。~/.tmux.conf の bind-key U が要る。FrontmostIfIterm_summary4 より上に置く）",
+            "manipulators": [
+                {
+                    "description": "LeftCommand + B_tmuxPrefix",
+                    "type": "basic",
+                    "from": <%= from("b", ["left_control"], ["caps_lock"]) %>,
+                    "to": <%= to([["b", ["left_control"]]]) %>,
+                    "conditions": [ <%= frontmost_application_if("iterm2") %> ]
+                },
+                {
+                    "description": "LeftCommand + T_PageDown",
+                    "type": "basic",
+                    "from": <%= from("t", ["left_control"], ["caps_lock"]) %>,
+                    "to": <%= to([["page_down", ["left_shift"]]]) %>,
+                    "conditions": [ <%= frontmost_application_if("iterm2") %> ]
+                },
+                {
+                    "description": "LeftCommand + O(オー)_tmuxSplitLeftRight",
+                    "type": "basic",
+                    "from": <%= from("o", ["left_control"]) %>,
+                    "to": <%= to([["b", ["left_control"]], ["5", ["left_shift"]]]) %>,
+                    "conditions": [ <%= frontmost_application_if("iterm2") %> ]
+                },
+                {
+                    "description": "LeftOption + O(オー)_tmuxSplitTopBottom",
+                    "type": "basic",
+                    "from": <%= from("o", ["left_option"]) %>,
+                    "to": <%= to([["b", ["left_control"]], ["quote", ["left_shift"]]]) %>,
+                    "conditions": [ <%= frontmost_application_if("iterm2") %> ]
+                },
+                {
+                    "description": "RightCommand + I_tmuxNextPane",
+                    "type": "basic",
+                    "from": <%= from("i", ["right_command"]) %>,
+                    "to": <%= to([["b", ["left_control"]], ["o"]]) %>,
+                    "conditions": [ <%= frontmost_application_if("iterm2") %> ]
+                },
+                {
+                    "description": "LeftCommand + Quote_tmuxUnsplit",
+                    "type": "basic",
+                    "from": <%= from("quote", ["left_control"]) %>,
+                    "to": <%= to([["b", ["left_control"]], ["u", ["left_shift"]]]) %>,
+                    "conditions": [ <%= frontmost_application_if("iterm2") %> ]
+                },
+                {
+                    "description": "RightCommand + Period_tmuxZoomToggle",
+                    "type": "basic",
+                    "from": <%= from("period", ["right_command"]) %>,
+                    "to": <%= to([["b", ["left_control"]], ["z"]]) %>,
+                    "conditions": [ <%= frontmost_application_if("iterm2") %> ]
+                },
+                {
+                    "description": "RightCommand + G_tmuxKillPane",
+                    "type": "basic",
+                    "from": <%= from("g", ["right_command"]) %>,
+                    "to": <%= to([["b", ["left_control"]], ["x"], ["y"]]) %>,
+                    "conditions": [ <%= frontmost_application_if("iterm2") %> ]
+                },
+                {
+                    "description": "RightCommand + B_tmuxChooseTree",
+                    "type": "basic",
+                    "from": <%= from("b", ["right_command"]) %>,
+                    "to": <%= to([["b", ["left_control"]], ["w"]]) %>,
+                    "conditions": [ <%= frontmost_application_if("iterm2") %> ]
+                },
+                {
+                    "description": "RightOption + B_tmuxDetach",
+                    "type": "basic",
+                    "from": <%= from("b", ["right_option"]) %>,
+                    "to": <%= to([["b", ["left_control"]], ["d"]]) %>,
+                    "conditions": [ <%= frontmost_application_if("iterm2") %> ]
+                },
+                {
+                    "description": "RightCommand + A_tmuxNewWindow",
+                    "type": "basic",
+                    "from": <%= from("a", ["right_command"]) %>,
+                    "to": <%= to([["b", ["left_control"]], ["c"]]) %>,
+                    "conditions": [ <%= frontmost_application_if("iterm2") %> ]
+                },
+                {
+                    "description": "RightCommand + L_tmuxNextWindow",
+                    "type": "basic",
+                    "from": <%= from("l", ["right_command"]) %>,
+                    "to": <%= to([["b", ["left_control"]], ["n"]]) %>,
+                    "conditions": [ <%= frontmost_application_if("iterm2") %> ]
+                }
+            ]
+        }
+    ]
+}
