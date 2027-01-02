@@ -5,6 +5,13 @@
             "description": "test_FrontmostIfIterm_tmux_summary（iTerm をいつも tmux で開く前提。~/.tmux.conf の bind-key U が要る。FrontmostIfIterm_summary4 より上に置く）",
             "manipulators": [
                 {
+                    "description": "RightOption + J_tmuxCommandPrompt",
+                    "type": "basic",
+                    "from": <%= from("j", ["right_option"], ["caps_lock"]) %>,
+                    "to": <%= to([["b", ["left_control"]], ["semicolon", ["left_shift"]]]) %>,
+                    "conditions": [ <%= frontmost_application_if("iterm2") %> ]
+                },
+                {
                     "description": "LeftCommand + B_tmuxPrefix",
                     "type": "basic",
                     "from": <%= from("b", ["left_control"], ["caps_lock"]) %>,
